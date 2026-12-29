@@ -23,14 +23,13 @@ export default function CTA() {
                 className="bg-gradient-to-r from-purple-900/40 to-blue-900/40 rounded-2xl p-8 md:p-12 border border-gray-800"
             >
                 <div className="max-w-4xl mx-auto text-center">
-                    <h2 className="text-3xl md:text-4xl font-bold mb-6">Let's Work Together!</h2>
+                    <h2 className="text-3xl md:text-4xl font-bold mb-6">Let's Connect!</h2>
                     <p className="text-gray-300 mb-8 text-lg">
-                        Have a project in mind or want to discuss potential opportunities?
-                        I'm currently available for freelance work and full-time positions.
+                        Interested in AI, data science, or building useful technology? I'd love to connect and discuss ideas, projects, and learning opportunities.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
                         <Link
-                            href="mailto:alicodespace@gmail.com"
+                            href="mailto:sabajunaid146@gmail.com"
                             className="px-8 py-4 rounded-full bg-gradient-to-r from-purple-600 to-blue-500 text-white hover:opacity-90 transition-opacity font-medium"
                         >
                             Get In Touch
