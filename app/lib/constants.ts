@@ -64,20 +64,12 @@ export const projects = [
         liveUrl: 'https://final-figma-9.vercel.app/'
     },
     {
-        name: 'Image Gallery Website',
-        image: '/images/imagegallary.png',
-        description: 'A responsive image gallery to showcase and explore photos using smooth transitions and a clean interface.',
-        technologies: ['HTML', 'CSS', 'JavaScript'],
-        githubUrl: 'https://github.com/Saba988/Imagegallary.git',
-        liveUrl: 'https://imagegallary-six.vercel.app/'
-    },
-    {
-        name: 'Simple Calculator',
-        image: '/images/simplecalculator.png',
-        description: 'A clean, responsive calculator built with HTML, CSS, and JavaScript for basic mathematical operations.',
-        technologies: ['HTML', 'CSS', 'JavaScript'],
-        githubUrl: 'https://github.com/Saba988/SimpleCalculator.git',
-        liveUrl: 'https://simple-calculator-cctn.vercel.app/'
+        name: 'MCP Server Development',
+        image: '/images/mcp-server.svg',
+        description: 'Building and deploying Model Context Protocol servers with custom tools, URI-based resources, reusable prompts, and resource change notifications. Integrated and tested with Claude and ChatGPT using TypeScript, Cloudflare Workers, and Cloudflare KV.',
+        technologies: ['TypeScript', 'MCP SDK', 'Cloudflare Workers', 'Cloudflare KV', 'Claude', 'ChatGPT'],
+        githubUrl: 'https://github.com/Saba988/learn-mcp',
+        liveUrl: ''
     },
     {
         name: 'AI Chatbot with Chainlit',
