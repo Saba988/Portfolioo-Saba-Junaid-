@@ -32,8 +32,11 @@ export default function Hero() {
                     <h2 className="text-2xl md:text-4xl font-semibold mb-6 text-gray-300">
                         Agentic AI Developer
                     </h2>
+                    <p className="text-base md:text-lg text-purple-300 mb-5">
+                        Aspiring Forward Deployed Engineer (FDE)
+                    </p>
                     <p className="text-lg text-gray-400 mb-8">
-                        I build AI-powered applications, intelligent agents, and practical software solutions using Python, MCP, and modern web technologies.
+                        I build AI-powered applications, intelligent agents, and practical software solutions using Python, MCP, and modern web technologies. I am interested in turning real-world needs into useful, integrated AI solutions.
                     </p>
                     <div className="flex flex-wrap gap-4">
                         <Link
