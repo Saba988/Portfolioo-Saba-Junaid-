@@ -59,6 +59,13 @@ export default function Hero() {
                         >
                             Contact Me
                         </Link>
+                        <a
+                            href="/Resume%28Saba%20Junaid%29.pdf"
+                            download="Resume(Saba Junaid).pdf"
+                            className="px-6 py-3 rounded-full border border-purple-500 text-white hover:bg-purple-900/40 transition-colors"
+                        >
+                            Download Resume
+                        </a>
                     </div>
                 </motion.div>
 
