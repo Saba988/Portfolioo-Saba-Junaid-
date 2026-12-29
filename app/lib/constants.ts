@@ -1,6 +1,5 @@
 import {
     FiGithub,
-    FiTwitter,
     FiLinkedin,
     FiMail,
     FiCode,
@@ -9,8 +8,14 @@ import {
     FiDatabase,
     FiCpu
 } from 'react-icons/fi'
-import { FaReact, FaNodeJs, FaPython } from 'react-icons/fa'
-import { SiNextdotjs, SiTypescript, SiTailwindcss, SiGraphql, SiPython, SiCplusplus, SiC } from 'react-icons/si'
+import {
+    SiNextdotjs,
+    SiTypescript,
+    SiTailwindcss,
+    SiPython,
+    SiCplusplus,
+    SiC
+} from 'react-icons/si'
 
 export const navLinks = [
     { name: 'Home', href: 'home' },
@@ -23,103 +28,99 @@ export const navLinks = [
 export const socialLinks = [
     { name: 'GitHub', url: 'https://github.com/Saba988', icon: FiGithub },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/saba-junaid-ab86b1313/', icon: FiLinkedin },
-    { name: 'Email', url: '', icon: FiMail },
+    { name: 'Email', url: 'mailto:sabajunaid146@gmail.com', icon: FiMail },
 ]
 
 export const skills = [
-    { name: 'TypeScript', icon: SiTypescript },
-    { name: 'Next.js', icon: SiNextdotjs },
     { name: 'Python', icon: SiPython },
-    { name: 'TailwindCSS', icon: SiTailwindcss },
+    { name: 'TypeScript', icon: SiTypescript },
+    { name: 'JavaScript', icon: SiTypescript },
     { name: 'C++', icon: SiCplusplus },
-    { name: 'C', icon: SiC},
+    { name: 'C', icon: SiC },
+    { name: 'Next.js', icon: SiNextdotjs },
+    { name: 'React.js', icon: SiNextdotjs },
+    { name: 'Tailwind CSS', icon: SiTailwindcss },
+    { name: 'MCP Tools, Resources & Prompts', icon: FiCpu },
+    { name: 'AI Agents & LLM Integrations', icon: FiCpu },
+    { name: 'RAG', icon: FiDatabase },
+    { name: 'n8n Automation', icon: FiLayers },
+    { name: 'Pandas & NumPy', icon: FiDatabase },
+    { name: 'Scikit-learn', icon: FiDatabase },
+    { name: 'Streamlit', icon: FiSmartphone },
+    { name: 'Chainlit', icon: FiCode },
+    { name: 'Cloudflare Workers & KV', icon: FiCpu },
+    { name: 'OpenCode', icon: FiCode },
+    { name: 'OpenClaw', icon: FiCpu },
+    { name: 'Git & GitHub', icon: FiGithub },
 ]
 
 export const projects = [
     {
-        name: 'Foodtuck Website', 
+        name: 'Foodtuck Website',
         image: '/images/foodtuck.png',
-        description:"Discover mouth-watering meals with ease — browse menus, view chef specialties, and enjoy a seamless food ordering experience." ,
+        description: 'Discover mouth-watering meals with ease — browse menus, view chef specialties, and enjoy a seamless food ordering experience.',
         technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Vercel'],
         githubUrl: 'https://github.com/Saba988/FinalFigma-9.git',
         liveUrl: 'https://final-figma-9.vercel.app/'
     },
-   {
-    name: 'Image Gallery Website',
-    image: '/images/imagegallary.png',
-    description: 'A beautifully designed image gallery to showcase and explore photos using smooth transitions and responsive design.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    githubUrl: 'https://github.com/Saba988/Imagegallary.git',
-    liveUrl: 'https://imagegallary-six.vercel.app/'
+    {
+        name: 'Image Gallery Website',
+        image: '/images/imagegallary.png',
+        description: 'A responsive image gallery to showcase and explore photos using smooth transitions and a clean interface.',
+        technologies: ['HTML', 'CSS', 'JavaScript'],
+        githubUrl: 'https://github.com/Saba988/Imagegallary.git',
+        liveUrl: 'https://imagegallary-six.vercel.app/'
     },
     {
-    name: 'Simple Calculator',
-    image: '/images/simplecalculator.png',
-    description: 'A clean, responsive calculator built with HTML, CSS, and JavaScript, performing basic math operations with a user-friendly interface..',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    githubUrl: 'https://github.com/Saba988/SimpleCalculator.git',
-    liveUrl: 'https://simple-calculator-cctn.vercel.app/'
-
-
-},
-{
-    name: 'AI Chatbot with Chainlit',
-    image: '/images/chatbot.png',
-    description: 'An interactive AI chatbot powered by Chainlit and OpenAI Agent SDK. Supports real-time conversation with custom tools and streaming responses.',
-    technologies: ['Chainlit', 'OpenAI Agent SDK', 'Python', 'Railway'],
-    githubUrl: 'https://github.com/Saba988/Chainlit_Chatbot.git',
-    liveUrl: 'https://web-production-4d6b8.up.railway.app/'
-}
-,
-{
-    name: 'Dastarkhwan Planner ',
-    image: '/images/dasterkhawn.png',
-    description: 'Streamlit platform connecting people to share surplus food, reduce waste, and support communities with dignity.',
-    technologies: ['Python', 'Streamlit', 'Pandas', 'Numpy', 'Vercel'],
-    githubUrl: 'https://github.com/YourUsername/dastarkhwan-planner',
-    liveUrl: 'https://dastarkhwanplanner-sj.streamlit.app/'
-}
-,
+        name: 'Simple Calculator',
+        image: '/images/simplecalculator.png',
+        description: 'A clean, responsive calculator built with HTML, CSS, and JavaScript for basic mathematical operations.',
+        technologies: ['HTML', 'CSS', 'JavaScript'],
+        githubUrl: 'https://github.com/Saba988/SimpleCalculator.git',
+        liveUrl: 'https://simple-calculator-cctn.vercel.app/'
+    },
     {
-    name: 'Dynamic Blog Platform',
-    image: '/images/blog.png',
-    description: 'Create and manage dynamic blog content with Next.js. Supports SEO-friendly pages, interactive UI, and real-time content updates.',
-    technologies: ['Next.js', 'TypeScript', 'Tailwind CSS','Vercel'],
-    githubUrl: 'https://github.com/Alirazahaider/loan-repayment-calculator', 
-    liveUrl: 'https://loan-repayment-tracker.vercel.app/' 
-
-    
+        name: 'AI Chatbot with Chainlit',
+        image: '/images/chatbot.png',
+        description: 'An interactive AI chatbot built with Chainlit and OpenAI Agent SDK, demonstrating conversational AI and agent orchestration.',
+        technologies: ['Chainlit', 'OpenAI Agent SDK', 'Python', 'Railway'],
+        githubUrl: 'https://github.com/Saba988/Chainlit_Chatbot.git',
+        liveUrl: 'https://web-production-4d6b8.up.railway.app/'
+    },
+    {
+        name: 'Dastarkhwan Planner',
+        image: '/images/dasterkhawn.png',
+        description: 'A Streamlit food donation planning app designed to help organize surplus food sharing and community support.',
+        technologies: ['Python', 'Streamlit', 'Pandas', 'NumPy'],
+        githubUrl: '',
+        liveUrl: 'https://dastarkhwanplanner-sj.streamlit.app/'
     }
-  
 ]
-
-
 
 export const services = [
     {
-        title: 'Web Development',
-        description: 'Interactive, scalable web apps using Next.js, TypeScript, Tailwind CSS, and Python backends.',
-        icon: FiCode
-    },
-    {
-        title: 'AI & Data Science Solutions',
-        description: 'AI-powered apps, data visualizations, and ML models for real-world problems like Fake News Detection and more.',
+        title: 'AI & Agentic Development',
+        description: 'AI-powered applications, agent workflows, and Model Context Protocol integrations using practical, modern tools.',
         icon: FiCpu
     },
     {
-        title: 'Streamlit Dashboards & Tools',
-        description: 'Build fast, secure, and visually appealing dashboards with Streamlit for business and data applications.',
-        icon: FiSmartphone
-    },
-    {
-        title: 'Python Development & Automation',
-        description: 'Custom Python solutions including OOP apps, APIs with FastAPI, automation scripts, and secure systems.',
+        title: 'Data Science & Python',
+        description: 'Python-based data analysis, data-driven applications, and interactive tools using the data science ecosystem.',
         icon: FiDatabase
     },
     {
-        title: 'UI/UX & Personal Branding Tools',
-        description: 'Clean, intuitive designs with a focus on user experience, personal branding, and business-centric applications.',
+        title: 'Web Development',
+        description: 'Responsive web interfaces and applications using React, Next.js, TypeScript, and Tailwind CSS.',
+        icon: FiCode
+    },
+    {
+        title: 'Workflow Automation',
+        description: 'Connected workflows and practical automations using tools such as n8n and AI integrations.',
         icon: FiLayers
+    },
+    {
+        title: 'Streamlit & Chatbot Apps',
+        description: 'Interactive dashboards, Python applications, and conversational interfaces using Streamlit and Chainlit.',
+        icon: FiSmartphone
     }
 ];
-
