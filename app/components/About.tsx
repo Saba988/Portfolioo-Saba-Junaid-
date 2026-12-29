@@ -29,6 +29,12 @@ export default function About() {
                     <p className="text-gray-400 mb-6">
                         My recent work includes building Model Context Protocol (MCP) servers with tools, resources, and prompts, integrating AI agents, and developing Python applications with Streamlit and Chainlit. I value learning by building, testing, and improving real projects.
                     </p>
+                    <div className="mb-7">
+                        <h3 className="text-xl font-semibold mb-3">Career Direction: Forward Deployed Engineering</h3>
+                        <p className="text-gray-400">
+                            Aspiring Forward Deployed Engineer (FDE), interested in working closely with users and teams to understand real problems, build practical AI-powered solutions, integrate them with existing systems, and improve them through testing and feedback.
+                        </p>
+                    </div>
                     <h3 className="text-xl font-semibold mb-3">Learning & Development</h3>
                     <p className="text-gray-400 mb-3">
                         BS Computer Science — Virtual University
@@ -39,9 +45,22 @@ export default function About() {
                     <p className="text-gray-400 mb-3">
                         Panaversity Learn MCP Bootcamp · GIAIC AI & Computing · Bano Qabil 4.0
                     </p>
-                    <p className="text-gray-400">
-                        OpenCode technical workshop — AI-assisted coding, Plan Mode, Build Mode, and practical project workflows.
-                    </p>
+
+                    <div className="mt-6 rounded-xl border border-gray-800 bg-gray-900/70 p-5">
+                        <h3 className="text-lg font-semibold mb-2">OpenCode Workshop</h3>
+                        <p className="text-sm text-purple-300 mb-3">
+                            Saylani Mass IT Training (SMIT) · AI-Assisted Coding
+                        </p>
+                        <p className="text-gray-400 text-sm mb-3">
+                            A hands-on workshop exploring how OpenCode can support practical software development.
+                        </p>
+                        <ul className="list-disc list-inside space-y-2 text-sm text-gray-400">
+                            <li>OpenCode setup, authentication, and editor/terminal workflow</li>
+                            <li>Planning tasks with Plan Mode before implementation with Build Mode</li>
+                            <li>Writing effective prompts and guiding AI-assisted coding</li>
+                            <li>Developing a practical Streamlit project, followed by testing and troubleshooting</li>
+                        </ul>
+                    </div>
                 </motion.div>
 
                 <motion.div
