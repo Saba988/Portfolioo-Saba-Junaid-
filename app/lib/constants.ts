@@ -72,6 +72,14 @@ export const projects = [
         liveUrl: ''
     },
     {
+        name: 'AI-Native Textbook',
+        image: '/images/mcp-server.svg',
+        description: 'A structured, version-controlled textbook website built with Docusaurus, organizing learning content into clear documentation and chapters.',
+        technologies: ['Docusaurus', 'React', 'Markdown', 'Documentation'],
+        githubUrl: 'https://github.com/Saba988/book-creation-hackathonnn',
+        liveUrl: ''
+    },
+    {
         name: 'AI Chatbot with Chainlit',
         image: '/images/chatbot.png',
         description: 'An interactive AI chatbot built with Chainlit and OpenAI Agent SDK, demonstrating conversational AI and agent orchestration.',
