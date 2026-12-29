@@ -36,21 +36,30 @@ export default function About() {
                         </p>
                     </div>
                     <h3 className="text-xl font-semibold mb-3">Learning & Development</h3>
-                    <p className="text-gray-400 mb-3">
-                        BS Computer Science — Virtual University
-                    </p>
-                    <p className="text-gray-400 mb-3">
-                        AI & Data Science training — Saylani Mass IT Training and PITP (NED)
-                    </p>
-                    <p className="text-gray-400 mb-3">
-                        Panaversity Learn MCP Bootcamp · GIAIC AI & Computing · Bano Qabil 4.0
-                    </p>
+                    <p className="text-gray-400 mb-3">BS Computer Science — Virtual University</p>
+                    <p className="text-gray-400 mb-3">AI & Data Science training — Saylani Mass IT Training and PITP (NED)</p>
+                    <p className="text-gray-400 mb-3">Panaversity Learn MCP Bootcamp · GIAIC AI & Computing · Bano Qabil 4.0</p>
+
+                    <div className="mt-6 rounded-xl border border-gray-800 bg-gray-900/70 p-5">
+                        <h3 className="text-lg font-semibold mb-2">Speaking & Workshops</h3>
+                        <p className="text-sm text-purple-300 mb-3">Speaker / Session Lead · Upliftra Network</p>
+                        <p className="text-gray-400 text-sm mb-3">
+                            Led a practical session on building AI agents and automating real-world tasks, with a learn-by-doing approach.
+                        </p>
+                        <ul className="list-disc list-inside space-y-2 text-sm text-gray-400">
+                            <li>Building a simple AI agent to perform tasks</li>
+                            <li>Creating automated workflows to reduce manual effort</li>
+                            <li>Exploring real-world applications of AI</li>
+                            <li>Integrating AI automation into personal projects</li>
+                        </ul>
+                        <a href="https://www.linkedin.com/company/upliftra-network/" target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm text-purple-300 hover:text-white transition-colors">
+                            Upliftra Network
+                        </a>
+                    </div>
 
                     <div className="mt-6 rounded-xl border border-gray-800 bg-gray-900/70 p-5">
                         <h3 className="text-lg font-semibold mb-2">OpenCode Workshop</h3>
-                        <p className="text-sm text-purple-300 mb-3">
-                            Saylani Mass IT Training (SMIT) · AI-Assisted Coding
-                        </p>
+                        <p className="text-sm text-purple-300 mb-3">Saylani Mass IT Training (SMIT) · AI-Assisted Coding</p>
                         <p className="text-gray-400 text-sm mb-3">
                             A hands-on workshop exploring how OpenCode can support practical software development.
                         </p>
@@ -70,10 +79,7 @@ export default function About() {
                     <h3 className="text-xl font-semibold mb-6">My Skills</h3>
                     <div className="flex flex-wrap gap-4">
                         {skills.map((skill) => (
-                            <div
-                                key={skill.name}
-                                className="px-4 py-2 bg-gray-900 rounded-full flex items-center gap-2"
-                            >
+                            <div key={skill.name} className="px-4 py-2 bg-gray-900 rounded-full flex items-center gap-2">
                                 <skill.icon className="w-5 h-5 text-blue-400" />
                                 <span>{skill.name}</span>
                             </div>
