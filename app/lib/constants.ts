@@ -88,6 +88,14 @@ export const projects = [
         liveUrl: 'https://web-production-4d6b8.up.railway.app/'
     },
     {
+        name: 'n8n AI Call Agent',
+        image: '/images/n8n-ai-call-agent.svg',
+        description: 'An automated voice appointment booking agent integrating ElevenLabs voice AI, n8n webhook workflows, and Google Sheets for appointment data. Illustrative project visual; live demo is currently unavailable.',
+        technologies: ['n8n', 'ElevenLabs', 'Google Sheets', 'Webhooks', 'Voice AI'],
+        githubUrl: '',
+        liveUrl: ''
+    },
+    {
         name: 'Dastarkhwan Planner',
         image: '/images/dasterkhawn.png',
         description: 'A Streamlit food donation planning app designed to help organize surplus food sharing and community support.',
