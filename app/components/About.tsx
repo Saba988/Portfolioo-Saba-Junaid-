@@ -61,7 +61,7 @@ export default function About() {
             <motion.div variants={fadeIn('up', 'spring', 0.1, 1)} className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
                     <div className="h-full rounded-xl border border-gray-800 bg-gray-900/70 p-5">
                         <h3 className="text-lg font-semibold mb-2">AI Agent and AI Automation</h3>
-                        <p className="text-sm text-purple-300 mb-3">Speaker / Session Lead · Saylani Mass IT Training (SMIT)</p>
+                        <p className="text-sm text-purple-300 mb-3">Speaker / Session Lead · Upliftra Network</p>
                         <p className="text-gray-400 text-sm mb-3">
                             Led a practical, learn-by-doing session on building AI agents and automating real-world tasks.
                         </p>
