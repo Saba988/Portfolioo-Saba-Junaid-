@@ -30,11 +30,12 @@ export default function Hero() {
                         Hi, I'm <span className="bg-gradient-to-r from-purple-600 to-blue-500 bg-clip-text text-transparent">Saba Junaid</span>
                     </h1>
                     <h2 className="text-2xl md:text-4xl font-semibold mb-6 text-gray-300">
-                        Web Developer
+                        Agentic AI Developer
                     </h2>
                     <p className="text-lg text-gray-400 mb-8">
-                    I craft responsive, modern, and intuitive web applications using cutting-edge technologies.</p>
-                    <div className="flex gap-4">
+                        I build AI-powered applications, intelligent agents, and practical software solutions using Python, MCP, and modern web technologies.
+                    </p>
+                    <div className="flex flex-wrap gap-4">
                         <Link
                             href="/projects"
                             onClick={(e) => {
@@ -65,10 +66,11 @@ export default function Hero() {
                     <div className='relative mx-auto md:ml-auto'>
                         <Image
                             src="/SabaJunaid.png"
-                            alt="ali-avatar"
+                            alt="Portrait of Saba Junaid"
                             className="rounded-full w-full xl:w-[90%] mx-auto md:ml-auto h-full object-cover"
                             width={350}
                             height={350}
+                            priority
                         />
                         <span className="-top-16 -left-24 xl:-left-28 inset-0 relative flex size-5 mx-auto">
                             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#2bb700] opacity-75"></span>
@@ -86,8 +88,8 @@ export default function Hero() {
                     <Link
                         key={link.name}
                         href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        target={link.name === 'Email' ? undefined : '_blank'}
+                        rel={link.name === 'Email' ? undefined : 'noopener noreferrer'}
                         className="text-gray-400 hover:text-white transition-colors"
                         aria-label={link.name}
                     >
