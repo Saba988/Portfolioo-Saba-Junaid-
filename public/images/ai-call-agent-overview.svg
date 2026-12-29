@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1f2937"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9333ea"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="26" y="26" width="1148" height="623" rx="24" fill="#0b1120" stroke="#374151" stroke-width="2"/>
+<text x="58" y="72" fill="#f9fafb" font-family="Arial,sans-serif" font-size="24" font-weight="700">AI CALL AGENT</text>
+<text x="1140" y="70" fill="#a78bfa" text-anchor="end" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">ILLUSTRATIVE PREVIEW</text>
+<line x1="600" y1="102" x2="600" y2="610" stroke="#374151" stroke-width="2"/>
+<!-- ElevenLabs side -->
+<text x="64" y="132" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="17" font-weight="700">VOICE AI INTERFACE</text>
+<rect x="64" y="158" width="490" height="410" rx="18" fill="#171d2b" stroke="#3b4254"/>
+<rect x="88" y="182" width="442" height="52" rx="10" fill="#222a3a"/>
+<circle cx="116" cy="208" r="11" fill="#a78bfa"/>
+<text x="140" y="214" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="17" font-weight="700">Appointment Assistant</text>
+<text x="110" y="277" fill="#9ca3af" font-family="Arial,sans-serif" font-size="14">AI voice agent</text>
+<circle cx="309" cy="365" r="74" fill="#312e81" opacity=".5" filter="url(#shadow)"/>
+<circle cx="309" cy="350" r="57" fill="url(#accent)"/>
+<path d="M297 325v50 M282 337v26 M312 315v70 M327 337v26 M342 330v40" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<text x="309" y="442" text-anchor="middle" fill="#f9fafb" font-family="Arial,sans-serif" font-size="18" font-weight="700">Ready to talk</text>
+<text x="309" y="468" text-anchor="middle" fill="#9ca3af" font-family="Arial,sans-serif" font-size="13">Voice-based booking assistant</text>
+<rect x="202" y="496" width="214" height="42" rx="21" fill="url(#accent)"/>
+<text x="309" y="523" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Start conversation</text>
+<!-- n8n side -->
+<text x="646" y="132" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="17" font-weight="700">N8N WORKFLOW NODES</text>
+<rect x="646" y="158" width="490" height="410" rx="18" fill="#171d2b" stroke="#3b4254"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+  <rect x="680" y="205" width="118" height="72" rx="12" fill="#252d3d" stroke="#a78bfa" stroke-width="2"/>
+  <text x="739" y="235" fill="#f9fafb" font-size="14" font-weight="700">Webhook</text><text x="739" y="256" fill="#9ca3af" font-size="11">Incoming call</text>
+  <path d="M800 241h30" stroke="#a78bfa" stroke-width="3"/><path d="M824 234l8 7-8 7" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="837" y="205" width="118" height="72" rx="12" fill="#252d3d" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="896" y="235" fill="#f9fafb" font-size="14" font-weight="700">AI Agent</text><text x="896" y="256" fill="#9ca3af" font-size="11">Understand request</text>
+  <path d="M957 241h30" stroke="#a78bfa" stroke-width="3"/><path d="M981 234l8 7-8 7" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="994" y="205" width="118" height="72" rx="12" fill="#252d3d" stroke="#60a5fa" stroke-width="2"/>
+  <text x="1053" y="235" fill="#f9fafb" font-size="14" font-weight="700">Calendar</text><text x="1053" y="256" fill="#9ca3af" font-size="11">Check booking</text>
+  <path d="M1053 279v52" stroke="#a78bfa" stroke-width="3"/><path d="M1046 323l7 8 7-8" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="994" y="337" width="118" height="72" rx="12" fill="#252d3d" stroke="#34d399" stroke-width="2"/>
+  <text x="1053" y="367" fill="#f9fafb" font-size="14" font-weight="700">Google Sheets</text><text x="1053" y="388" fill="#9ca3af" font-size="11">Save appointment</text>
+  <path d="M994 373H955" stroke="#a78bfa" stroke-width="3"/><path d="M963 366l-8 7 8 7" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="837" y="337" width="118" height="72" rx="12" fill="#252d3d" stroke="#f59e0b" stroke-width="2"/>
+  <text x="896" y="367" fill="#f9fafb" font-size="14" font-weight="700">Response</text><text x="896" y="388" fill="#9ca3af" font-size="11">Confirm details</text>
+</g>
+<text x="891" y="480" text-anchor="middle" fill="#9ca3af" font-family="Arial,sans-serif" font-size="13">Conceptual workflow — not a live n8n capture</text>
+<rect x="840" y="510" width="102" height="5" rx="2.5" fill="#7c3aed"/>
+</svg>

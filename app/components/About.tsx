@@ -24,13 +24,24 @@ export default function About() {
                     className="md:w-1/2"
                 >
                     <p className="text-gray-400 mb-6">
-    I'm a curious and driven Computer Science student with a passion for AI, data science, and web development. I'm currently exploring the world of Python, Streamlit, and Next.js to build meaningful and interactive applications.
-</p>
-<p className="text-gray-400 mb-6">
-    My journey started back in college, and ever since, I've been excited about using technology to solve real-world problems. Whether it's building smart tools, working on creative business ideas, or improving my personal brand, I love turning ideas into action through code and creativity.
-</p>
-
-                    
+                        I'm a Computer Science student focused on Agentic AI, data science, and software development. I enjoy turning ideas into useful applications, from AI-powered assistants and automation workflows to data-driven tools.
+                    </p>
+                    <p className="text-gray-400 mb-6">
+                        My recent work includes building Model Context Protocol (MCP) servers with tools, resources, and prompts, integrating AI agents, and developing Python applications with Streamlit and Chainlit. I value learning by building, testing, and improving real projects.
+                    </p>
+                    <h3 className="text-xl font-semibold mb-3">Learning & Development</h3>
+                    <p className="text-gray-400 mb-3">
+                        BS Computer Science — Virtual University
+                    </p>
+                    <p className="text-gray-400 mb-3">
+                        AI & Data Science training — Saylani Mass IT Training and PITP (NED)
+                    </p>
+                    <p className="text-gray-400 mb-3">
+                        Panaversity Learn MCP Bootcamp · GIAIC AI & Computing · Bano Qabil 4.0
+                    </p>
+                    <p className="text-gray-400">
+                        OpenCode technical workshop — AI-assisted coding, Plan Mode, Build Mode, and practical project workflows.
+                    </p>
                 </motion.div>
 
                 <motion.div
