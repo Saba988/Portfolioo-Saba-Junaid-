@@ -58,7 +58,7 @@ export default function About() {
                     </div>
 
                     <div className="mt-6 rounded-xl border border-gray-800 bg-gray-900/70 p-5">
-                        <h3 className="text-lg font-semibold mb-2">OpenCode Workshop</h3>
+                        <h3 className="text-lg font-semibold mb-2">AI & AI Automation</h3>
                         <p className="text-sm text-purple-300 mb-3">Saylani Mass IT Training (SMIT) · AI-Assisted Coding</p>
                         <p className="text-gray-400 text-sm mb-3">
                             A hands-on workshop exploring how OpenCode can support practical software development.
