@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100d2c"/><stop offset="1" stop-color="#101d48"/></linearGradient>
+ <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+<circle cx="1460" cy="110" r="180" fill="#4f46e5" opacity=".12"/><circle cx="80" cy="800" r="220" fill="#9333ea" opacity=".10"/>
+<g font-family="Arial,sans-serif">
+ <text x="80" y="115" fill="#fff" font-size="58" font-weight="700">AI Voice Appointment Agent</text>
+ <text x="82" y="165" fill="#b9b4dc" font-size="27">Automated booking with voice AI &amp; workflow automation</text>
+ <rect x="65" y="215" width="650" height="560" rx="28" fill="#111329" stroke="#5541a7" stroke-width="3"/>
+ <rect x="65" y="215" width="650" height="74" rx="25" fill="#1b1b3c"/>
+ <text x="105" y="262" fill="#f5f3ff" font-size="28" font-weight="700">Voice Agent</text>
+ <circle cx="640" cy="252" r="9" fill="#22c55e"/>
+ <circle cx="390" cy="420" r="105" fill="#6d28d9" opacity=".18" filter="url(#glow)"/>
+ <circle cx="390" cy="420" r="76" fill="url(#purple)"/>
+ <path d="M390 376v60m-28-38v17a28 28 0 0 0 56 0v-17m-28 45v20m-20 0h40" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+ <text x="390" y="545" text-anchor="middle" fill="#fff" font-size="29" font-weight="700">Talk to Your AI Agent</text>
+ <text x="390" y="585" text-anchor="middle" fill="#aaa6cf" font-size="21">Book an appointment effortlessly</text>
+ <path d="M190 640q20-45 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#8b5cf6" stroke-width="8" stroke-linecap="round"/>
+ <rect x="120" y="690" width="510" height="48" rx="18" fill="#29264f"/>
+ <text x="145" y="722" fill="#ddd6fe" font-size="19">“I'd like to book an appointment.”</text>
+ <rect x="755" y="215" width="780" height="560" rx="28" fill="#111329" stroke="#4b4b9c" stroke-width="3"/>
+ <rect x="755" y="215" width="780" height="74" rx="25" fill="#1b1b3c"/>
+ <text x="800" y="262" fill="#f5f3ff" font-size="28" font-weight="700">Workflow Builder</text>
+ <g stroke="#39365e" stroke-width="1" opacity=".55"><path d="M790 320h710M790 370h710M790 420h710M790 470h710M790 520h710M790 570h710M790 620h710M790 670h710M840 305v430M900 305v430M960 305v430M1020 305v430M1080 305v430M1140 305v430M1200 305v430M1260 305v430M1320 305v430M1380 305v430M1440 305v430"/></g>
+ <g fill="none" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"><path d="M930 495h75"/><path d="M1175 495h70"/><path d="M1120 455c0-85 90-85 90-85h35"/><path d="M1120 535c0 85 90 85 90 85h35"/></g>
+ <g><rect x="800" y="430" width="130" height="130" rx="18" fill="#24234b" stroke="#8b5cf6" stroke-width="3"/><text x="865" y="485" fill="#c4b5fd" font-size="28" text-anchor="middle">⌁</text><text x="865" y="525" fill="#fff" font-size="18" text-anchor="middle">Webhook</text></g>
+ <g><rect x="1005" y="430" width="170" height="130" rx="18" fill="#292052" stroke="#a855f7" stroke-width="4"/><text x="1090" y="485" fill="#c4b5fd" font-size="30" text-anchor="middle">✦</text><text x="1090" y="525" fill="#fff" font-size="18" text-anchor="middle">AI Voice Agent</text></g>
+ <g><rect x="1245" y="320" width="220" height="115" rx="18" fill="#20244c" stroke="#6366f1" stroke-width="3"/><text x="1355" y="365" fill="#a5b4fc" font-size="27" text-anchor="middle">▦</text><text x="1355" y="405" fill="#fff" font-size="18" text-anchor="middle">Appointment Details</text></g>
+ <g><rect x="1245" y="560" width="220" height="115" rx="18" fill="#20244c" stroke="#6366f1" stroke-width="3"/><text x="1355" y="605" fill="#86efac" font-size="27" text-anchor="middle">▤</text><text x="1355" y="645" fill="#fff" font-size="18" text-anchor="middle">Google Sheets</text></g>
+ <text x="800" y="720" fill="#aaa6cf" font-size="18">Webhook → AI Agent → Appointment + Google Sheets</text>
+</g></svg>
